@@ -1,8 +1,12 @@
 ## Oi meu nome é Aline
 Estudante do Instituto Federal Catarinense
+
 Curso Informática
+
 Interior Fraiburgo SC
+
 Amo arte, terror e a cor azul💙
+
 Futura Professora📕📖
 
 
