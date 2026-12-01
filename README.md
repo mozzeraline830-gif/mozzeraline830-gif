@@ -9,6 +9,7 @@ Amo arte, terror e a cor azul💙
 
 Futura Professora📕📖
 
+Oque eu mais gosto no curso: As amizades
 
 <!--
 **mozzeraline830-gif/mozzeraline830-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
